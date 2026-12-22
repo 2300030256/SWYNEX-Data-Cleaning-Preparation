@@ -1,0 +1,14 @@
+Column,Data_Type_Before,Data_Type_After,Missing_Before,Missing_After,Exact_Duplicates_Before,Exact_Duplicates_After,Cleaning_Action
+Order_ID,object,string,0,0,0,0,Trimmed leading/trailing whitespace
+Order_Date,object,datetime64[ns],0,0,0,0,Parsed to datetime; invalid parses become NaT
+Category,object,string,0,0,0,0,Trimmed leading/trailing whitespace
+Product,object,string,0,0,0,0,Trimmed leading/trailing whitespace
+Quantity,int64,int64,0,0,0,0,Converted to numeric; invalid values become NaN
+Unit_Price_INR,float64,float64,0,0,0,0,Converted to numeric; invalid values become NaN
+Discount_Pct,float64,float64,0,0,0,0,Converted to numeric; invalid values become NaN
+Total_Sales_INR,float64,float64,0,0,0,0,Converted to numeric; invalid values become NaN
+Profit_INR,float64,float64,0,0,0,0,Converted to numeric; invalid values become NaN
+Payment_Method,object,string,0,0,0,0,Trimmed leading/trailing whitespace
+Fulfillment,object,string,0,0,0,0,Trimmed leading/trailing whitespace
+Order_Status,object,string,0,0,0,0,Trimmed leading/trailing whitespace
+Ship_State,object,string,0,0,0,0,Trimmed leading/trailing whitespace
